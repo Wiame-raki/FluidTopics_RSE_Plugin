@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Fluid Topics Eco-Meter",
+  "version": "1.0",
+  "description": "Affiche l'empreinte carbone des sessions Fluid Topics",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
