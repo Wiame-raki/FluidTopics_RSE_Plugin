@@ -2,10 +2,6 @@
 # 🌱 Fluid Topics Eco-Meter (Extension Chrome)
 
 
----
-
-
-
 ## Fonctionnalités
 
 * **Analyse Temps Réel :** Détecte instantanément la frappe au clavier (`keyup`) et les changements de page.
@@ -17,7 +13,7 @@
 
 * ** Agnostique :** Fonctionne sur l'interface Fluid Topics, mais aussi sur n'importe quel formulaire web pour des besoins de démonstration.
 
----
+
 
 ##  Installation (Mode Développeur)
 
@@ -33,9 +29,9 @@ Cette extension n'est pas publiée sur le Chrome Store (projet interne). Voici c
 
 5. **C'est prêt !** L'extension est active. Naviguez sur une page et commencez à taper du texte pour voir le badge apparaître en bas à droite.
 
----
 
-## 🧪 Méthodologie de Calcul
+
+##  Méthodologie de Calcul
 
 L'extension utilise les constantes définies dans l'État de l'Art du projet (Livrable 1).
 
@@ -61,9 +57,9 @@ L'énergie totale () est la somme de deux composantes, multipliée par l'efficac
 
 * `I_carbone` : **475 gCO2/kWh** (Moyenne mondiale Cloud).
 
----
 
-## 📂 Structure du Projet
+
+##  Structure du Projet
 
 ```text
 FluidGreenExtension/
